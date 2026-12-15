@@ -1,0 +1,18 @@
+Item	Title	Source
+Table 1	Dataset composition and chronological partitions	Raw CSV; A/split_membership.csv.gz; A/corrected_split_summary.csv
+Table 2	Predictors and selected feature sets	A/experiment_manifest.json; notebook Cells 7–8
+Table 3	Validation search and selected seed-42 settings	A/validation_all_candidates.csv; A/validation_selected_configurations.csv; A/freeze_manifest.json
+Table 4	Validation performance, with reference predictors	A/validation_selected_models.csv; B/validation_reference_baselines.csv
+Table 5	Pooled test performance and descriptive AP intervals	A/pooled_test_primary_seed.csv; A/reference_baseline_results.csv; B/bootstrap_metric_intervals.csv
+Table 6	Pooled performance over five training seeds	A/training_seed_summary.csv; A/pooled_test_all_seeds.csv
+Table 7	Project AP, prevalence, and agreement with pooled AP ranking	B/project_performance_primary.csv; B/pooled_vs_macro.csv; B/rank_agreement_by_project.csv
+Table 8	Pooled–project ranking agreement (project-resampled intervals)	B/ranking_agreement_intervals.csv
+Table 9	Test-size stability across cohorts and common-cohort AP spread	B/test_size_cohort_summary.csv; B/test_size_metric_spread.csv; B/test_size_design.csv
+Table 10	Principal AP sensitivity results	C/eligibility_sensitivity.csv; C/duplicate_sensitivity_comparison.csv; B/year_and_strict_eligibility_sensitivity.csv
+Table S1	Twenty selected GB examples at threshold 0.61 (descriptive observations)	C/GB_error_examples_for_review.csv
+Figure 1	Paired project-level AP differences (GB minus RF) with descriptive 95% bootstrap intervals.	B/project_AP_difference_forest.png
+Figure 2	Project-wise AP ranks. Rank 1 represents the highest unrounded AP.	B/project_rank_heatmap.png
+Figure 3	AP best-set retention by requested test size and aggregation cohort.	B/test_size_stability.png
+Figure 4	Mean empirical AP spread across the common five-project cohort, by model.	B/test_size_AP_spread.png
+Figure 5	Changes in pooled AP for GB and RF under test-only project removal.	B/project_removal_AP.png
+Figure 6	Frozen GB validation AP decrease, mean ± SD across 30 permutations per feature or joint feature group.	C/GB_validation_permutation_importance.png

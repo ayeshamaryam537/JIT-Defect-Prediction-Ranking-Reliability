@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it using the metadata below."
+title: "Reliability of Model Rankings in Just-in-Time Defect Prediction: A Multi-Project Evaluation Across Test-Set Size"
+type: software
+authors:
+  - given-names: Ayesha
+    family-names: Maryam
+    affiliation: International Islamic University Islamabad
+keywords:
+  - Just-in-time defect prediction
+  - ApacheJIT
+  - Model ranking reliability
+  - Empirical software engineering
+  - Reproducibility

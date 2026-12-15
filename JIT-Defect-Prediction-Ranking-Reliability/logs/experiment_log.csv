@@ -1,0 +1,8 @@
+Phase,Notebook cells,Recorded seconds,Evidence and scope
+Candidate tuning,8,362.343799,A experiment_manifest.json
+Five-seed fitting,9,266.532333,A experiment_manifest.json
+Test evaluation,10,12.851024,A experiment_manifest.json
+Bootstrap,14,161.840000,Cell 14 stored output
+Stratified subsampling,15,47.870000,Cell 15 stored output
+Deduplicated refit,23,66.820000,Cell 23 stored output; included in sensitivity phase
+Sensitivity stage total,20–26,600.171778,C sensitivity_completion.json

@@ -1,0 +1,1 @@
+Local verification of the repository assembly: PASS. Original archive SHA-256 and CRC checks passed; numerical audit, generated main tables and original figure copies matched; seven plot designs regenerated. Supplementary tables S2–S7 generated successfully (196 total rows). No retraining or fresh Colab execution was performed.

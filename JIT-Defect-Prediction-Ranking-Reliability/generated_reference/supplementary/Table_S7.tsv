@@ -1,0 +1,8 @@
+Scenario	C	Threshold	AP	R@20	MCC
+Full C0.1 balanced	0.1	0.56	0.628696	0.399741	0.430844
+Full C0.01 balanced	0.01	0.56	0.628162	0.398445	0.429016
+Size C0.1 balanced	0.1	0.47	0.652654	0.415290	0.418783
+Size C0.01 balanced	0.01	0.45	0.652734	0.415290	0.419478
+Full without aexp	0.1	0.57	0.628921	0.400389	0.427979
+Full without experience	0.1	0.57	0.610631	0.388727	0.403164
+Full C0.1 unweighted	0.1	0.36	0.628834	0.396501	0.424446

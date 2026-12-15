@@ -1,0 +1,11 @@
+# Recorded package versions for the historical experimental run (Python 3.13.18).
+# Incomplete environment record: original matplotlib and IPython versions were not recorded.
+# Install matching versions if available; do not silently substitute versions for model loading.
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+joblib==1.6.0
+scipy==1.16.3
+# Plotting / notebook display dependencies used but historical versions unrecorded:
+matplotlib
+ipython

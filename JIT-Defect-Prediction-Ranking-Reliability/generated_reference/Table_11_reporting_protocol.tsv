@@ -1,0 +1,7 @@
+Stage	Recommended practice	Evidence motivating recommendation
+Data and design	Audit labels, splits and repeated vectors; use comparable populations and tuned baselines.	Hadoop anomaly and competitive size-LR.
+Evaluation perspectives	Report pooled and project-wise metrics, equal-weight means and prevalence.	Different pooled and macro orderings.
+Ranking and uncertainty	Report tie-aware agreement, paired effects and descriptive intervals; repeat training.	Low project-winner agreement and small RF–GB difference.
+Test size and time	Report stability and metric spread at several sizes, controlling cohort membership; compare temporal windows.	Common-cohort retention improves; time windows differ.
+Composition and preprocessing	Evaluate project exclusions, eligibility and reasonable data-treatment alternatives.	Metric-dependent removal effects and refit reversal.
+Transparency	Freeze settings, predictions, code and source hashes; qualify claims by metric and population.	Evidence depends on declared evaluation conditions.
